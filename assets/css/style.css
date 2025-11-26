@@ -1,0 +1,44 @@
+
+
+#logo{
+    display: block;
+    margin: auto;
+}
+
+nav{
+ text-align: center;
+ border-top: 2px solid orange;
+ margin: 10px;
+ background-color: yellow;
+}
+
+h1{
+    text-align: center;
+}
+
+#upper{
+    text-transform: uppercase;
+    color: red;
+}
+
+#cap{
+    text-transform: capitalize;
+    color: rgb(24, 110, 110);
+}
+
+#box1{
+    max-width: 50%;
+    margin: auto;
+}
+
+
+article{
+    max-width: 50%;
+    margin: auto;
+}
+
+
+
+#list{
+    list-style-type: none;
+}
